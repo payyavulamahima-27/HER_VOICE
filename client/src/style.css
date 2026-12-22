@@ -1,0 +1,303 @@
+
+/* HER VOICE - Global Styling */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #faf8fc;
+  color: #292235;
+  line-height: 1.6;
+}
+
+button, input {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navigation */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #713b91;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #494052;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #a34eae;
+}
+
+/* Hero Section */
+
+.hero {
+  min-height: 480px;
+  padding: 90px 7%;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #f2e5fa, #fff1f4);
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  color: #48245f;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #62566b;
+  margin-bottom: 28px;
+}
+
+.primary-btn {
+  display: inline-block;
+  padding: 13px 27px;
+  background: #713b91;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #54276f;
+}
+
+/* Section */
+
+.section {
+  padding: 65px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  color: #48245f;
+  font-size: 32px;
+}
+
+.section-heading p {
+  color: #777080;
+  margin-top: 8px;
+}
+
+/* Category Cards */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.category-card {
+  background: white;
+  padding: 28px 20px;
+  border-radius: 14px;
+  text-align: center;
+  border: 1px solid #eee5f2;
+  box-shadow: 0 5px 20px rgba(60,30,70,0.06);
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(60,30,70,0.12);
+}
+
+.category-card h3 {
+  color: #713b91;
+  margin-bottom: 10px;
+}
+
+.category-card p {
+  color: #777080;
+  font-size: 14px;
+}
+
+/* Resources */
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.resource-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #eee5f2;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.resource-card h3 {
+  color: #54276f;
+  margin-bottom: 10px;
+}
+
+.resource-card p {
+  color: #6d6574;
+}
+
+/* Footer */
+
+.footer {
+  background: #34213f;
+  color: white;
+  padding: 30px 7%;
+  text-align: center;
+}
+
+.footer p {
+  color: #e4d9e9;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .resource-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    padding: 65px 7%;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .category-grid,
+  .resource-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 45px 6%;
+  }
+}
+.login-container {
+  max-width: 400px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-container input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.login-container button,
+.section button {
+  background: #5145cd;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.login-container button:hover,
+.section button:hover {
+  background: #382fa5;
+}
+.login-container textarea {
+  display: block;
+  width: 90%;
+  min-height: 120px;
+  padding: 12px;
+  margin: 10px auto;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+.login-container input {
+  box-sizing: border-box;
+  display: block;
+  margin: 10px auto;
+}
+
+.login-container button {
+  display: block;
+  margin: 15px auto;
+}
+.resource-card {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
