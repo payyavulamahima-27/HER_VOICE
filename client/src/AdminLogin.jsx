@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 
-const API_URL =  "https://her-voice-phaa.onrender.com"
-
+const API_URL = "https://her-voice-phaa.onrender.com/api/users";
 let adminToken = null;
 
 export function getAdminToken() {
