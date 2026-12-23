@@ -9,8 +9,8 @@ function Admin() {
 const handleLogout = () => {
   clearAdminToken();
   setIsAdminLoggedIn(false);
+  alert("Logout successful!");
 };
-
   return (
     <section className="section">
       {!isAdminLoggedIn ? (
