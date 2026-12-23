@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const API_URL = "http://localhost:5000/api/users";
+const API_URL =  "https://her-voice-phaa.onrender.com"
 
 let adminToken = null;
 
